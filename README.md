@@ -6,4 +6,5 @@ Anixia Clientは、Android版 Minecraft Bedrock Edition 向けに開発された
 使用AI：Claude
 
 このModの二次配布、自作発言、逆コンパイルは禁止です。
-## ※このModはオープンソースではありません！
+
+※このModはオープンソースではありません！
